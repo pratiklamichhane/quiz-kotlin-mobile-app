@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Quiz App</string>
+    <string name="welcome_title">Quiz Application</string>
+    <string name="welcome_subtitle">Enter your name to begin the quiz.</string>
+    <string name="name_hint">Player name</string>
+    <string name="start_quiz">Start Quiz</string>
+    <string name="no_score_yet">Your last score will appear here.</string>
+    <string name="enter_name_error">Please enter your name</string>
+    <string name="last_score_format">Last score of %1$s: %2$d/%3$d</string>
+    <string name="quiz_for_player">Player: %1$s</string>
+    <string name="question_counter_format">Question %1$d of %2$d</string>
+    <string name="next">Next</string>
+    <string name="submit">Submit</string>
+    <string name="select_option_message">Please select one option.</string>
+    <string name="result_title">Quiz Result</string>
+    <string name="score_format">%1$s, your score is %2$d/%3$d</string>
+    <string name="excellent_message">Excellent work, %1$s!</string>
+    <string name="good_message">Good job, %1$s. Try once more for a higher score.</string>
+    <string name="try_again_message">Keep practicing, %1$s. You can do better on the retry.</string>
+    <string name="retry_quiz">Retry</string>
+</resources>
